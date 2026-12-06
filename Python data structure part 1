@@ -1,0 +1,522 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "d8b110a8-ed00-4944-9ab7-c3380f925790",
+   "metadata": {},
+   "source": [
+    "                                                      Python\n",
+    "Python is an high-level,interpreted,general-purpose programming language used to develop apllications,automate tasks,\n",
+    "analyse data,built websites and create artificial intelligence and machine learning models.\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "1f49892d-e6bd-40b2-a2b8-94c5b2a38e32",
+   "metadata": {},
+   "source": [
+    "Python was created by Guido Van Rossum and first released in 1991"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c6d7e901-2363-4f68-a80d-aa95656ad891",
+   "metadata": {},
+   "source": [
+    "Print(): it is a buil-in function,used to display information on the screen."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "373d672f-3d70-4a84-8b16-13de219679a7",
+   "metadata": {},
+   "source": [
+    "Variables: variables is the container used to store the data,and can be used later"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "4e72b907-08e8-47d5-9e7b-641aa16ef492",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello Python\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"Hello Python\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "1ffb43dc-ed53-4507-8337-4e3ee63b7fea",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello Python\n"
+     ]
+    }
+   ],
+   "source": [
+    "name=\"Hello Python\"\n",
+    "print(name)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "63afbf08-bf97-4435-b8e3-addbac8214f5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "60\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(23+37)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "ee03de0c-be82-4899-8a64-f9cee93dfd4f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello thareena\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"Hello\"+\" \"+\"thareena\")\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "81aa315e-e52e-47dd-a31c-f205088ad6ec",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "                                               Python built-in data types\n",
+    "numeric: \n",
+    " 1.int-->integer(+ve and -ve number without decimals) eg:1,6,-98,-65\n",
+    " 2.float-->floating point(decimal values) eg:6.87,9.0\n",
+    " 3.complex-->the combination of real and the imaginary part, eg:4+7j,6+7i\n",
+    "\n",
+    "sequences:\n",
+    " 1.str-->collection of characters\n",
+    " 2.list-->collection of elements of different data type\n",
+    " 3.tuple-->collection of elements of different data types\n",
+    "\n",
+    "set:\n",
+    " 1.set\n",
+    " 2.frozenset\n",
+    "\n",
+    "Mapping:\n",
+    " 1.Dict:key:value pair elements\n",
+    "\n",
+    "Boolean:\n",
+    " bool\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "000eb15f-bb9f-4600-afd3-2ea4a0bf6deb",
+   "metadata": {},
+   "source": [
+    "type():u can use to confirm the data type"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "4ab81198-9727-4ead-9d3c-2312394b1c59",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "<class 'int'>\n"
+     ]
+    }
+   ],
+   "source": [
+    "a=10\n",
+    "print(type(a))\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "deaa5542-3adf-4f3f-95c0-f42f052e6bca",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "<class 'str'>\n"
+     ]
+    }
+   ],
+   "source": [
+    "name=\"Hello python\"\n",
+    "print(type(name))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "b07035df-640d-4c4f-947c-3b52f647a52f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "<class 'float'>\n"
+     ]
+    }
+   ],
+   "source": [
+    "a=45.90\n",
+    "print(type(a))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "0162bdbc-c36e-493a-a109-61e3020ba33d",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "<class 'list'>\n"
+     ]
+    }
+   ],
+   "source": [
+    "list=[8,\"Hello\",True,89.0]\n",
+    "print(type(list))"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "16c59dd7-18e4-4bde-87ef-a9df48e4edd7",
+   "metadata": {},
+   "source": [
+    "input():which allows us to create the user input"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 19,
+   "id": "27ebdb57-609e-4c7a-b837-720b3ee42f2f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "enter your name Thareena\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hi Thareena Welcome to python\n"
+     ]
+    }
+   ],
+   "source": [
+    "name=input(\"enter your name\")\n",
+    "print(\"Hi\",name,\"Welcome to python\")\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 21,
+   "id": "fe13728f-676c-4fcf-97b4-c0005de37284",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "enter your age 21\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Your age is 21\n"
+     ]
+    }
+   ],
+   "source": [
+    "age=int(input(\"enter your age\"))\n",
+    "print(\"Your age is\",age)\n",
+    "        "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 22,
+   "id": "9d770f4a-f72d-437a-bc32-30f9adaf117c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "enter your salary 25000\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Your salary is 25000.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "salary=float(input(\"enter your salary\"))\n",
+    "print(\"Your salary is\",salary)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "428c94cd-885f-4eae-81ea-4b65980c8132",
+   "metadata": {},
+   "source": [
+    "                                                  SEQUENCES: STRING"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 24,
+   "id": "47e52898-08b6-45a4-9ceb-32c33999699c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Welcome to python\n"
+     ]
+    }
+   ],
+   "source": [
+    "str_name=\"Welcome to python\"\n",
+    "print(str_name)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a9e7f13c-132a-4f6d-8c8e-c2d0ae10da67",
+   "metadata": {},
+   "source": [
+    "indexing: Extracting the position of the characters,extraction can be done in two ways left to right and right to left.\n",
+    "indexing starts from zero"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 25,
+   "id": "440716b0-f660-42b0-a7f4-a7ee5c22690a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "W\n",
+      "e\n",
+      "l\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(str_name[0])\n",
+    "print(str_name[1])\n",
+    "print(str_name[2])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 26,
+   "id": "85a51f00-f296-4065-8c75-4e42fb57af81",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "n\n",
+      "o\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(str_name[-1])\n",
+    "print(str_name[-2])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 27,
+   "id": "d6415161-3436-49d7-8d41-df78ce4bb507",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "c\n",
+      "e\n",
+      "W\n",
+      "l\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(str_name[3])\n",
+    "print(str_name[1])\n",
+    "print(str_name[0])\n",
+    "print(str_name[2])"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7ec6705a-a78e-4d24-af13-080768c89533",
+   "metadata": {},
+   "source": [
+    "Slicing:extracting the group of elements\n",
+    "\n",
+    "[start:stop:step]\n",
+    "\n",
+    "start-->default-0th position\n",
+    "\n",
+    "stop-->n-1\n",
+    "\n",
+    "step-->skipping count"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 29,
+   "id": "5dd937d8-e8e7-40a4-a65b-50c837248a28",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "'Welco'"
+      ]
+     },
+     "execution_count": 29,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "str_name[0:5]"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 30,
+   "id": "8f5f99d5-839f-4875-bd19-d9300a643405",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "'lcome'"
+      ]
+     },
+     "execution_count": 30,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "str_name[2:7]"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 31,
+   "id": "fc775672-aa6a-48f1-b486-8e9553d12e1a",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "'Welcome'"
+      ]
+     },
+     "execution_count": 31,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "str_name[:7]"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c3ae1ed8-f5a3-4bd1-9bdb-7bb889cf90bb",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.6"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
