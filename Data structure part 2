@@ -1,0 +1,453 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "7d0f8a3f-0d47-4b30-b8c4-b5522b64a52e",
+   "metadata": {},
+   "source": [
+    "string slicing:"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "67c48e0f-0266-42af-9819-f30b60c9e2ce",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "llo Go\n"
+     ]
+    }
+   ],
+   "source": [
+    "a=\"Hello Good Morning\"\n",
+    "print(a[2:8])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "94d8b63d-f09b-4ee4-8617-8240745ff65e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello Good Morning\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(a[:])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "3eaf50d1-92e0-4f7b-8c11-5a4ef1118065",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "gninroM dooG olleH\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(a[::-1])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "b33680f4-3b41-48a5-81be-95836358e468",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "el o\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(a[1:9:2])"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b099cdf6-1a7c-460f-a09a-d759b708fce4",
+   "metadata": {},
+   "source": [
+    "String Built-in Functions in python"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "d68125dc-ffde-4c94-8217-31ce1acbdb87",
+   "metadata": {},
+   "source": [
+    "upper():it will convert the data into uppercase\n",
+    "lower():it will convert the data into lowercase"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "596281f4-7459-470a-a586-509be604c76f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "PYTHON IS A PROGRAMMING LANGUAGE\n",
+      "python is a programming language\n",
+      "Python is a programming language\n",
+      "Python Is A Programming Language\n",
+      "PYTHON IS A PROGRAMMING LANGUAGE\n",
+      "0\n",
+      "2\n",
+      "0\n"
+     ]
+    }
+   ],
+   "source": [
+    "s=\"python is a programming language\"\n",
+    "print(s.upper())\n",
+    "print(s.lower())\n",
+    "print(s.capitalize())\n",
+    "print(s.title())\n",
+    "print(s.swapcase())\n",
+    "print(s.find(\"python\"))\n",
+    "print(s.count('p'))\n",
+    "print(s.index(\"p\"))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "66140d6a-61e9-4232-aab4-29fbf39d6be2",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "True\n",
+      "False\n",
+      "True\n",
+      "True\n",
+      "False\n"
+     ]
+    }
+   ],
+   "source": [
+    "s=\"pythonisaprogramminglanguage\"\n",
+    "print(s.isalpha())\n",
+    "print(s.isdigit())\n",
+    "print(s.isalnum())\n",
+    "print(s.islower())\n",
+    "print(s.isupper())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "7d702fab-0fa7-479b-a28c-703bb229f1be",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "pythonisaprogramminglanguage\n"
+     ]
+    }
+   ],
+   "source": [
+    "s=\"    pythonisaprogramminglanguage\"\n",
+    "print(s.strip())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "4d0cd5ac-5d8d-48a0-aafb-6a63b7cf2db7",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "python is Not easy\n",
+      "('python ', 'is', ' very easy')\n",
+      "['python', 'is', 'very', 'easy']\n"
+     ]
+    }
+   ],
+   "source": [
+    "s=\"python is very easy\"\n",
+    "print(s.replace(\"very\",\"Not\"))\n",
+    "print(s.partition(\"is\"))\n",
+    "print(s.split())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "5a405c96-98b2-476b-a792-75987dde1781",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "hello how are you\n"
+     ]
+    }
+   ],
+   "source": [
+    "name=[\"hello\",\"how\",\"are\",\"you\"]\n",
+    "print(\" \".join(name))"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "35e20196-5f8e-4101-9089-34a786354250",
+   "metadata": {},
+   "source": [
+    "format()"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 20,
+   "id": "6d624dc7-49d7-495b-9f36-dbe640889d40",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "enter you name Thareena\n",
+      "enter your age 21\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "my name isThareenaand age is21\n"
+     ]
+    }
+   ],
+   "source": [
+    "name=input(\"enter you name\")\n",
+    "age=int(input(\"enter your age\"))\n",
+    "print(\"my name is{}and age is{}\".format(name,age))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 23,
+   "id": "cbc807f4-dbfa-46f6-b9ba-921586e4c462",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "enter your name Lalu prasad\n",
+      "enter your age 23\n",
+      "enter your salary 50000\n",
+      "enter department name Analytics\n",
+      "enter designation Data analyst\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "my name isLalu prasad and age is23 and salary is50000.0 and department isAnalytics and role isData analyst\n"
+     ]
+    }
+   ],
+   "source": [
+    "name=input(\"enter your name\")\n",
+    "age=int(input(\"enter your age\"))\n",
+    "salary=float(input(\"enter your salary\"))\n",
+    "dept=input(\"enter department name\")\n",
+    "role=input(\"enter designation\")\n",
+    "print(\"my name is{} and age is{} and salary is{} and department is{} and role is{}\".format(name,age,salary,dept,role))"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8998c6a8-15c6-4181-97b6-d0725d3c9197",
+   "metadata": {},
+   "source": [
+    "List: is a one of the sequence data type,which is ordered and mutable\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 24,
+   "id": "58e0d3bf-1d67-4a81-a9c9-a27e6717160d",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['Hello', 89, 89.9, True]\n"
+     ]
+    }
+   ],
+   "source": [
+    "list_1=[\"Hello\",89,89.90,True]\n",
+    "print(list_1)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "2c7dbd51-d550-49a7-9e05-2b041e7171a6",
+   "metadata": {},
+   "source": [
+    "Indexing and slicing"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 25,
+   "id": "0e85df45-bada-4a7d-aa4f-66b90b510e8d",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "True\n"
+     ]
+    }
+   ],
+   "source": [
+    "list_1[0]\n",
+    "list_1[1]\n",
+    "list_1[2]\n",
+    "print(list_1[-1])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 26,
+   "id": "e19b8431-98a9-467d-89ee-01bace68bde7",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "[True, 89.9, 89, 'Hello']"
+      ]
+     },
+     "execution_count": 26,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "list_1[::-1]"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 27,
+   "id": "be6c3da4-13ff-4fb7-991f-3a66e0031d0a",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "[89, True]"
+      ]
+     },
+     "execution_count": 27,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "list_1[1:7:2]"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 34,
+   "id": "73138aca-05df-49db-83fa-5a36fca065c5",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "list_1=[8,\"Hello\",89]\n",
+    "list_1.insert(2,\"Apple\")\n",
+    "list_1.append(\"Mango\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 35,
+   "id": "4f7fa9bf-5389-478d-aecd-a985a68bc057",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "[8, 'Hello', 'Apple', 89, 'Mango']"
+      ]
+     },
+     "execution_count": 35,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "list_1"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "12691d69-bc34-43e8-b363-ade656b2e440",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.6"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
