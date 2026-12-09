@@ -1,0 +1,489 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "b6017242-62b6-48b3-9bea-d0d1e11a1719",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[24, 25, 26, 27, 28]\n"
+     ]
+    }
+   ],
+   "source": [
+    "age_list = [24, 25, 26, 27, 28]\n",
+    "print(age_list)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "c5e3cf35-43f0-4a94-ba52-651557e96042",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['Anu', 'Binu', 'Chitra', 'Divya', 'Ezhil']\n"
+     ]
+    }
+   ],
+   "source": [
+    "name_list = [\"Anu\", \"Binu\", \"Chitra\", \"Divya\", \"Ezhil\"]\n",
+    "print(name_list)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "a8bce865-5da0-489d-a2da-7510cdb157f9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['Anu', 'Binu', 'Chitra', 'Divya', 'Ezhil', 'Yazhini']\n"
+     ]
+    }
+   ],
+   "source": [
+    "name_list.append(\"Yazhini\")\n",
+    "print(name_list)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "a68e59e1-0c5b-499f-b604-d12948d79f51",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[24, 25, 30, 26, 27, 28]\n"
+     ]
+    }
+   ],
+   "source": [
+    "age_list.insert(2, 30)\n",
+    "print(age_list)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "c32b7b7d-47cf-435e-abae-6fa95bac7532",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['Anu', 'Binu', 'Chitra', 'Divya', 'Ezhil']\n"
+     ]
+    }
+   ],
+   "source": [
+    "name_list.remove(\"Yazhini\")\n",
+    "print(name_list)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "0afbe300-74cc-4a0a-9993-a7c65c67d856",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[24, 25, 30, 26, 27]\n"
+     ]
+    }
+   ],
+   "source": [
+    "age_list.pop()\n",
+    "print(age_list)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "70331078-45d7-4e3e-b2c1-389b0bab3bc0",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[24, 25, 30, 26, 27, 29, 30, 26]\n"
+     ]
+    }
+   ],
+   "source": [
+    "age_list.extend([29, 30, 26])\n",
+    "print(age_list)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "51199b35-7ad3-49a8-a859-568d8b6f89bf",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[30, 30, 29, 27, 26, 26, 25, 24]\n"
+     ]
+    }
+   ],
+   "source": [
+    "age_list.sort(reverse=True)\n",
+    "print(age_list)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "aa77ab04-270d-43c1-a795-e24ac494ebf5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Maximum age: 30\n",
+      "Minimum age: 24\n",
+      "Sum of all ages: 217\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"Maximum age:\", max(age_list))\n",
+    "print(\"Minimum age:\", min(age_list))\n",
+    "print(\"Sum of all ages:\", sum(age_list))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "aac655c0-2356-41ac-8b50-fd1c17a5ecf6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Anu\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(name_list[0])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "0d6ce64d-0280-4bb4-a0b6-b716c738f5e6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Ezhil\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(name_list[-1])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "9cf77549-830a-445b-8914-47a8389efb1a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['Chitra', 'Divya', 'Ezhil']\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(name_list[2:5])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "d16771cb-befd-495a-b839-319fe62d3ea9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['Ezhil', 'Divya', 'Chitra', 'Binu', 'Anu']\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(name_list[::-1])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "3b7e30e1-b651-4545-af1d-920490615364",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "{'Anu': 85, 'Binu': 90, 'Chitra': 78, 'Divya': 88, 'Ezhil': 92}\n"
+     ]
+    }
+   ],
+   "source": [
+    "student_marks = {\n",
+    "    \"Anu\": 85,\n",
+    "    \"Binu\": 90,\n",
+    "    \"Chitra\": 78,\n",
+    "    \"Divya\": 88,\n",
+    "    \"Ezhil\": 92\n",
+    "}\n",
+    "\n",
+    "print(student_marks)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "6a0ba15d-9d93-4bd4-b296-bd3d05a51f8b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "85\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(student_marks[\"Anu\"])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "1d3fce6f-fb62-488a-b505-2324ac30a606",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "{'Anu': 85, 'Binu': 90, 'Chitra': 78, 'Divya': 88, 'Ezhil': 92, 'Janani': 80}\n"
+     ]
+    }
+   ],
+   "source": [
+    "student_marks[\"Janani\"] = 80\n",
+    "\n",
+    "print(student_marks)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "a7d1a6ae-ea22-41c3-adb9-a92fbe3bbf63",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "{'Anu': 85, 'Binu': 90, 'Chitra': 82, 'Divya': 88, 'Ezhil': 92, 'Janani': 80}\n"
+     ]
+    }
+   ],
+   "source": [
+    "student_marks[\"Chitra\"] = 82\n",
+    "\n",
+    "print(student_marks)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "3ad2a467-35ae-467c-817c-ef2e76f11f61",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Keys: dict_keys(['Anu', 'Binu', 'Chitra', 'Divya', 'Ezhil', 'Janani'])\n",
+      "Values: dict_values([85, 90, 82, 88, 92, 80])\n",
+      "Items: dict_items([('Anu', 85), ('Binu', 90), ('Chitra', 82), ('Divya', 88), ('Ezhil', 92), ('Janani', 80)])\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"Keys:\", student_marks.keys())\n",
+    "\n",
+    "print(\"Values:\", student_marks.values())\n",
+    "\n",
+    "print(\"Items:\", student_marks.items())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 19,
+   "id": "833be69d-be76-4a48-bc31-a770751fec6b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "{'a', 'u', 'i', 'e', 'o'}\n"
+     ]
+    }
+   ],
+   "source": [
+    "my_set = {'a', 'e', 'i', 'o', 'u', 'a', 'a', 'i'}\n",
+    "\n",
+    "print(my_set)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 21,
+   "id": "b2f4fa80-124a-453b-8c9d-f14306e9b458",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "{1, 3, 5, 7, 9}\n",
+      "{2, 3, 5, 8, 10}\n"
+     ]
+    }
+   ],
+   "source": [
+    "set1 = {1, 3, 5, 7, 9}\n",
+    "\n",
+    "set2 = {2, 3, 5, 8, 10}\n",
+    "\n",
+    "print(set1)\n",
+    "print(set2)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 22,
+   "id": "51356938-a2bd-43a1-ab9d-2f3ec3ac67cc",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Union: {1, 2, 3, 5, 7, 8, 9, 10}\n",
+      "Intersection: {3, 5}\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"Union:\", set1.union(set2))\n",
+    "\n",
+    "print(\"Intersection:\", set1.intersection(set2))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 23,
+   "id": "1cb6e784-5f4a-43fe-aa2f-2358fa7c4107",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter your score (0 to 10):  10\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Above Average: Excellent performance! Keep it up.\n"
+     ]
+    }
+   ],
+   "source": [
+    "score = float(input(\"Enter your score (0 to 10): \"))\n",
+    "\n",
+    "if score < 0 or score > 10:\n",
+    "    print(\"Invalid score! Please enter a score between 0 and 10.\")\n",
+    "\n",
+    "elif score > 7:\n",
+    "    print(\"Above Average: Excellent performance! Keep it up.\")\n",
+    "\n",
+    "elif score >= 4:\n",
+    "    print(\"Average: Good effort! Keep practicing, there's room for improvement.\")\n",
+    "\n",
+    "else:\n",
+    "    print(\"Below Average: Need to improve your performance, consistent practice will lead to better results.\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b77c8ecc-a06f-499f-9c1e-aa8f486ba2f1",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.6"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
