@@ -61,8 +61,8 @@
             <div class="navbar-inner">
                 <div class="container">
                     <div class="center-nav">
-                        <form action="/login?next=%2Ffiles%2Fstring%2520and%2520Tuple%2520assignment%25201%2520python%3F_xsrf%3D2%257Cc9f083a7%257C610edfb787c94cdd395d6166f6925b2a%257C1796540554" method="post" class="navbar-form pull-left">
-                            <input type="hidden" name="_xsrf" value="2|3edc3d15|fd75320a223f5b5f73dc1ba54f707aa9|1797261482"/>
+                        <form action="/login?next=%2Flab%2Ftree%2Fstring%2520and%2520Tuple%2520assignment%25201%2520python" method="post" class="navbar-form pull-left">
+                            <input type="hidden" name="_xsrf" value="2|4fe494e9|11bf0064f2d13fb0bd95ad6aa20908d8|1797261599"/>
                             
                             <label for="password_input"><strong>Password or token:</strong></label>
                             
@@ -117,8 +117,8 @@ http://localhost:8888/?token=c8de56fa... :: /Users/you/notebooks
         <h3>Setup a Password</h3>
         <p> You can also setup a password by entering your token and a new password
             on the fields below:</p>
-        <form action="/login?next=%2Ffiles%2Fstring%2520and%2520Tuple%2520assignment%25201%2520python%3F_xsrf%3D2%257Cc9f083a7%257C610edfb787c94cdd395d6166f6925b2a%257C1796540554" method="post" class="">
-            <input type="hidden" name="_xsrf" value="2|3edc3d15|fd75320a223f5b5f73dc1ba54f707aa9|1797261482"/>
+        <form action="/login?next=%2Flab%2Ftree%2Fstring%2520and%2520Tuple%2520assignment%25201%2520python" method="post" class="">
+            <input type="hidden" name="_xsrf" value="2|4fe494e9|11bf0064f2d13fb0bd95ad6aa20908d8|1797261599"/>
             <div class="form-group">
                 <label for="token_input">
                     <h4>Token</h4>
